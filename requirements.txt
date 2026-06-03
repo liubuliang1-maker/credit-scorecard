@@ -1,0 +1,7 @@
+pandas>=1.3
+numpy>=1.21
+scikit-learn>=1.0
+matplotlib>=3.4
+toad>=0.1.0
+# 选做 XGBoost 对比时再装:
+# xgboost>=1.5
